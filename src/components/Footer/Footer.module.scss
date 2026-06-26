@@ -1,0 +1,155 @@
+@use '../../styles/utils/mixins' as *;
+
+.footer {
+  background-color: $color-dark;
+  color: $color-white;
+  padding-block: 72px;
+
+  @include on-desktop {
+    padding-block: 96px;
+  }
+}
+
+.top {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+
+  @include on-desktop {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 80px;
+  }
+}
+
+.title {
+  color: $color-white;
+  font-weight: 600;
+  font-size: 32px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  @include on-desktop {
+    max-width: 460px;
+  }
+}
+
+.input {
+  margin-top: 24px;
+  padding-bottom: 12px;
+  border: none;
+  border-bottom: 1px solid rgba($color-white, 0.4);
+  background: transparent;
+  color: $color-white;
+  font-family: $font-heading;
+  font-weight: 600;
+  font-size: 15px;
+
+  &::placeholder {
+    color: rgba($color-white, 0.7);
+  }
+
+  &:focus {
+    outline: none;
+    border-bottom-color: $color-accent;
+  }
+}
+
+.send {
+  @include button-primary;
+
+  margin-top: 40px;
+  background-color: $color-accent-dark;
+
+  @include on-desktop {
+    width: 264px;
+  }
+}
+
+.contact {
+  @include on-desktop {
+    width: 362px;
+    flex-shrink: 0;
+  }
+}
+
+.block {
+  margin-top: 32px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  color: rgba($color-white, 0.5);
+
+  @include eyebrow;
+}
+
+.value {
+  color: $color-white;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.5;
+}
+
+.socials {
+  display: flex;
+  gap: 32px;
+  margin-top: 8px;
+}
+
+.social {
+  color: $color-white;
+
+  @include hover(color, $color-accent);
+}
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  margin-top: 64px;
+
+  @include on-tablet {
+    flex-direction: row;
+    gap: 48px;
+    margin-top: 96px;
+  }
+}
+
+.logo {
+  display: block;
+  width: 46px;
+  height: 28px;
+  flex-shrink: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px 40px;
+
+  @include on-tablet {
+    justify-content: flex-end;
+    flex: 1;
+  }
+}
+
+.navLink {
+  color: $color-white;
+
+  @include eyebrow;
+  @include hover(color, $color-accent);
+}

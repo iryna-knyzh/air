@@ -1,0 +1,35 @@
+@use '../../styles/utils/mixins' as *;
+
+.section {
+  background-color: $color-light;
+  padding-block: 64px;
+
+  @include on-desktop {
+    padding-block: 96px;
+  }
+}
+
+.heading {
+  color: $color-navy;
+  text-align: center;
+  font-weight: 600;
+  font-size: 40px;
+
+  @include on-desktop {
+    font-size: 52px;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 64px;
+  margin-top: 64px;
+  justify-items: center;
+
+  @include on-desktop {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    margin-top: 80px;
+  }
+}

@@ -1,0 +1,76 @@
+@use '../../styles/utils/mixins' as *;
+
+.slider {
+  position: relative;
+  width: 100%;
+}
+
+.photo {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-top-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+
+  @include on-desktop {
+    height: 680px;
+  }
+}
+
+.panel {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  @include on-desktop {
+    left: 48px;
+    right: 48px;
+    bottom: 48px;
+  }
+}
+
+.arrows {
+  display: flex;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background-color: $color-white;
+  color: $color-navy;
+  cursor: pointer;
+  transition: background-color $effect-duration;
+
+  &:hover {
+    background-color: $color-accent;
+    color: $color-white;
+  }
+}
+
+.description {
+  color: $color-white;
+}
+
+.caption {
+  display: block;
+  margin-bottom: 8px;
+
+  @include eyebrow;
+}
+
+.text {
+  font-size: 14px;
+  line-height: 1.4;
+  max-width: 266px;
+}

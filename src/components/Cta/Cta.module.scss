@@ -1,0 +1,136 @@
+@use '../../styles/utils/mixins' as *;
+
+.cta {
+  position: relative;
+  overflow: hidden;
+  background-color: $color-light;
+  padding-block: 96px;
+
+  @include on-desktop {
+    padding-block: 140px;
+  }
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.heading {
+  color: $color-navy;
+  font-weight: 600;
+  font-size: 36px;
+
+  @include on-desktop {
+    font-size: 52px;
+  }
+}
+
+.text {
+  margin-top: 24px;
+  max-width: 754px;
+  color: $color-body;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.5;
+
+  @include on-tablet {
+    font-size: 24px;
+  }
+}
+
+.button {
+  @include button-primary;
+
+  margin-top: 40px;
+  width: 264px;
+  max-width: 100%;
+}
+
+// Decorative floating outlined pills — desktop/tablet only.
+.shapes {
+  display: none;
+
+  @include on-tablet {
+    display: block;
+    position: absolute;
+    inset: 0;
+  }
+}
+
+.shape {
+  position: absolute;
+  border: 3px solid $color-accent;
+  border-radius: 12px;
+  opacity: 0.5;
+  transform: rotate(-65deg);
+
+  &:nth-child(1) {
+    top: 12%;
+    left: 4%;
+    width: 30px;
+    height: 76px;
+  }
+  &:nth-child(2) {
+    top: 8%;
+    left: 18%;
+    width: 16px;
+    height: 40px;
+  }
+  &:nth-child(3) {
+    top: 38%;
+    left: 7%;
+    width: 50px;
+    height: 128px;
+    border-width: 5px;
+  }
+  &:nth-child(4) {
+    bottom: 14%;
+    left: 12%;
+    width: 33px;
+    height: 84px;
+    border-width: 5px;
+  }
+  &:nth-child(5) {
+    bottom: 10%;
+    left: 22%;
+    width: 16px;
+    height: 40px;
+  }
+  &:nth-child(6) {
+    top: 16%;
+    right: 6%;
+    width: 31px;
+    height: 77px;
+  }
+  &:nth-child(7) {
+    top: 10%;
+    right: 16%;
+    width: 19px;
+    height: 48px;
+  }
+  &:nth-child(8) {
+    top: 40%;
+    right: 4%;
+    width: 51px;
+    height: 137px;
+    border-width: 5px;
+  }
+  &:nth-child(9) {
+    top: 30%;
+    right: 18%;
+    width: 50px;
+    height: 128px;
+    border-width: 5px;
+  }
+  &:nth-child(10) {
+    bottom: 16%;
+    right: 14%;
+    width: 16px;
+    height: 40px;
+  }
+}

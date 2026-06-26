@@ -1,0 +1,30 @@
+// NOTE: filename keeps the project's historical typo "viriables" on purpose.
+
+// Breakpoints (min-width). Mobile is the base — no variable/mixin.
+$tablet-min-width: 640px;
+$desktop-min-width: 1024px;
+$desktop-large-min-width: 1600px;
+
+// Colors
+$color-dark: #2a2a2a; // hero / footer background
+$color-light: #f4f7fb; // mid-section background
+$color-white: #ffffff; // cards
+$color-navy: #253757; // Text/100 — headings
+$color-slate: #334563; // Text/200 — "Learn more"
+$color-body: #6c788b; // paragraph text
+$color-eyebrow: #c0cdd7; // eyebrow labels / company names
+$color-accent: #2060f6;
+$color-accent-dark: #144ed4;
+
+// Effects
+$radius-card: 16px;
+$radius-button: 8px;
+$shadow-card: 0 9px 18px rgba(37, 41, 49, 0.03);
+$effect-duration: 0.3s;
+
+// Fonts
+$font-heading: 'Poppins', sans-serif;
+$font-body: 'Open Sans', sans-serif;
+
+// Layout
+$content-max-width: 1146px;

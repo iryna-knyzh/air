@@ -1,0 +1,40 @@
+@use '../../styles/utils/mixins' as *;
+
+.section {
+  background-color: $color-light;
+  padding-block: 64px;
+
+  @include on-desktop {
+    padding-block: 96px;
+  }
+}
+
+.eyebrow {
+  display: block;
+  color: $color-eyebrow;
+
+  @include eyebrow;
+}
+
+.heading {
+  margin-top: 16px;
+  color: $color-navy;
+  font-weight: 600;
+  font-size: 32px;
+
+  @include on-desktop {
+    font-size: 52px;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  margin-top: 48px;
+
+  @include on-desktop {
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 64px;
+  }
+}

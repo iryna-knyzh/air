@@ -1,0 +1,67 @@
+@use '../../styles/utils/mixins' as *;
+
+.header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 50;
+  padding-block: 20px;
+
+  @include on-desktop {
+    padding-block: 36px;
+  }
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  display: block;
+  width: 46px;
+  height: 28px;
+  flex-shrink: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.nav {
+  display: none;
+
+  @include on-desktop {
+    display: block;
+  }
+}
+
+.navList {
+  display: flex;
+  gap: 48px;
+}
+
+.navLink {
+  position: relative;
+  color: $color-white;
+
+  @include eyebrow;
+  @include hover(color, $color-accent);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.hire {
+  display: none;
+
+  @include on-tablet {
+    display: inline-flex;
+  }
+}
